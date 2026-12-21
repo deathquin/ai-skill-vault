@@ -8,7 +8,7 @@ updated: 2026-12-21
 AI는 이 Vault를 사용할 때 아래 순서로 읽는다.
 
 1. `00_Index.md`를 읽어 전체 구조와 선택 규칙을 확인한다.
-2. `registry.json`에서 후보를 빠르게 찾는다. 작업 성격에 맞는 `category`(`dev-workflow`, `design-ui`, `prompt-writing`, `docs-diagram`, `security`, `context-cost`)로 먼저 좁히면 후보를 줄일 수 있다.
+2. `registry.json`에서 후보를 빠르게 찾는다. 작업 성격에 맞는 `category`(`dev-workflow`, `design-ui`, `prompt-writing`, `docs-diagram`, `security`, `context-cost`, `data-db`, `research-web`)로 먼저 좁히면 후보를 줄일 수 있다.
 3. 관련 `Skills/<category>/`, `Plugins/<category>/`, `Workflows/` 노트의 frontmatter를 먼저 본다.
 4. 현재 사용 중인 플랫폼(ChatGPT, Claude, Gemini, Codex 등)과 `platforms`가 맞는 항목을 먼저 본다. `generic`은 플랫폼 공통으로 쓸 수 있는 항목이다.
 5. `status: adopted`를 우선하고, `candidate`는 사용자가 승인했거나 실험 목적일 때만 사용한다.

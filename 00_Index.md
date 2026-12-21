@@ -28,6 +28,18 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[ponytail]] — 최소 변경·과잉 구현 방지 스킬 후보
 - [[Spec-Kit]] — 스펙·설계·태스크의 단일 진실 원본
 - [[Superpowers]] — 구현·TDD·디버깅·리뷰·검증 전용, 설계 금지
+- [[context7]] — 최신·버전별 라이브러리 문서 조회 MCP 후보 (가장 먼저 추가할 만함)
+- [[github-mcp]] — 이슈·PR·CI를 에이전트가 직접 읽는 GitHub 공식 MCP 후보
+- [[playwright-mcp]] — 실제 브라우저 조작·흐름 검증 MCP 후보
+- [[chrome-devtools-mcp]] — 콘솔·네트워크·성능 디버깅 MCP 후보
+- [[serena]] — 심볼 단위 코드 탐색·편집 도구 후보
+- [[skill-creator]] — 커스텀 스킬 제작·평가 공식 메타 스킬 후보
+- [[grill-me]] — 구현 전 인터뷰로 요구사항 빈틈을 캐내는 스킬 후보
+- [[code-review]] — 확신도 필터로 오탐을 거르는 다중 에이전트 PR 리뷰 공식 플러그인 후보
+- [[commit-commands]] — 커밋·푸시·PR 생성 명령 공식 플러그인 후보
+- [[improve-codebase-architecture]] — 구조 개선 기회를 보고서로 보여주는 정기 점검 스킬 후보
+- [[handoff]] — 세션·에이전트 인수인계 문서 압축 스킬 후보
+- [[openspec]] — 변경분(delta)만 기록하는 스펙 관리 도구 후보 (초기 개발 후 전환 후보, 채택 미확정)
 
 ### 디자인/UI (`design-ui`)
 
@@ -49,10 +61,12 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 
 - [[archify]] — 아키텍처 다이어그램 생성 스킬 후보
 - [[markitdown]] — 문서 Markdown 변환 도구 후보
+- [[anthropic-document-skills]] — PPT·Word·Excel·PDF 생성 공식 스킬 모음 후보
 
 ### 보안 (`security`)
 
 - [[security-audit]] — 코드 보안 감사 스킬 후보
+- [[security-guidance]] — 코딩 도중 보안 위험을 경고하는 공식 플러그인 후보
 
 ### 컨텍스트·비용 (`context-cost`)
 
@@ -60,10 +74,23 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[rtk]] — 셸 명령 출력 압축으로 토큰 절약 후보 (가장 먼저 시험해볼 만함)
 - [[caveman]] — 답변을 짧게 만들어 출력 토큰 절약 후보
 - [[context-mode]] — 도구 출력을 컨텍스트 밖에 격리하는 토큰 절약 후보
+- [[claude-mem]] — 세션 간 기억으로 재설명 비용을 줄이는 플러그인 후보
+- [[ccusage]] — 토큰 사용량·비용 측정 도구 후보 (절감 효과 검증용)
+
+### 데이터·DB (`data-db`)
+
+- [[postgres-mcp-pro]] — PostgreSQL 스키마 조회·쿼리 튜닝 MCP 후보 (읽기 전용부터)
+- [[supabase-mcp]] — Supabase 프로젝트 관리 공식 MCP 후보 (범위 제한·읽기 전용부터)
+
+### 리서치·웹 (`research-web`)
+
+- [[exa-mcp]] — 본문 추출까지 해주는 AI용 웹 검색 MCP 후보
+- [[firecrawl-mcp]] — 웹사이트를 Markdown으로 긁어오는 추출 MCP 후보
+- [[research]] — 1차 출처로 조사해 인용 붙은 파일로 남기는 스킬 후보
 
 ## 폴더
 
-- `Skills/<category>/` — 개별 스킬 카드 (카테고리 하위 폴더: `dev-workflow`, `design-ui`, `prompt-writing`, `docs-diagram`, `security`, `context-cost`)
+- `Skills/<category>/` — 개별 스킬 카드 (카테고리 하위 폴더: `dev-workflow`, `design-ui`, `prompt-writing`, `docs-diagram`, `security`, `context-cost`, `data-db`, `research-web`)
 - `Plugins/<category>/` — 플러그인·프레임워크·MCP 카드 (카테고리 하위 폴더는 Skills와 동일)
 - `Workflows/` — 업무별 조합
 - `Decisions/` — 선택·폐기 이유와 실패 기록

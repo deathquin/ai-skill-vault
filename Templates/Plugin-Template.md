@@ -2,7 +2,7 @@
 type: plugin
 name: 
 status: candidate
-category: # dev-workflow, design-ui, prompt-writing, docs-diagram, security, context-cost 중 하나
+category: # dev-workflow, design-ui, prompt-writing, docs-diagram, security, context-cost, data-db, research-web 중 하나
 subcategory: 
 tasks: []
 platforms: [] # 예: chatgpt, claude, claude-code, gemini, gemini-cli, codex, cursor, github-copilot, generic

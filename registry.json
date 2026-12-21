@@ -18,7 +18,9 @@
     "prompt-writing",
     "docs-diagram",
     "security",
-    "context-cost"
+    "context-cost",
+    "data-db",
+    "research-web"
   ],
   "items": [
     {
@@ -542,6 +544,471 @@
       ],
       "note": "Plugins/context-cost/context-mode.md",
       "github": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "name": "Context7",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "library-docs-mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "라이브러리 문서",
+        "API 확인",
+        "환각 방지",
+        "최신 문서 조회"
+      ],
+      "note": "Plugins/dev-workflow/context7.md",
+      "github": "https://github.com/upstash/context7"
+    },
+    {
+      "name": "GitHub MCP Server",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "github-mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "이슈 조회",
+        "PR 리뷰",
+        "CI 로그",
+        "코드 검색",
+        "GitHub 연동"
+      ],
+      "note": "Plugins/dev-workflow/github-mcp.md",
+      "github": "https://github.com/github/github-mcp-server"
+    },
+    {
+      "name": "Playwright MCP",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "browser-automation-mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "브라우저 테스트",
+        "E2E 검증",
+        "화면 확인",
+        "UI 자동화"
+      ],
+      "note": "Plugins/dev-workflow/playwright-mcp.md",
+      "github": "https://github.com/microsoft/playwright-mcp"
+    },
+    {
+      "name": "Chrome DevTools MCP",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "browser-debugging-mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "브라우저 디버깅",
+        "콘솔 확인",
+        "네트워크 분석",
+        "성능 측정"
+      ],
+      "note": "Plugins/dev-workflow/chrome-devtools-mcp.md",
+      "github": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "name": "Serena",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "semantic-code-tools",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "코드 탐색",
+        "심볼 검색",
+        "참조 찾기",
+        "리팩터링",
+        "큰 코드베이스"
+      ],
+      "note": "Plugins/dev-workflow/serena.md",
+      "github": "https://github.com/oraios/serena"
+    },
+    {
+      "name": "skill-creator",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "claude",
+        "claude-code"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "스킬 제작",
+        "스킬 평가",
+        "프롬프트 다듬기",
+        "커스텀 스킬 개선"
+      ],
+      "note": "Skills/dev-workflow/skill-creator.md",
+      "github": "https://github.com/anthropics/skills"
+    },
+    {
+      "name": "grill-me",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "요구사항 확인",
+        "인터뷰",
+        "엣지케이스 발굴",
+        "설계 검증"
+      ],
+      "note": "Skills/dev-workflow/grill-me.md",
+      "github": "https://github.com/mattpocock/skills"
+    },
+    {
+      "name": "Anthropic Document Skills",
+      "type": "skill",
+      "category": "docs-diagram",
+      "status": "candidate",
+      "platforms": [
+        "claude",
+        "claude-code"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "PPT 제작",
+        "문서 생성",
+        "스프레드시트",
+        "PDF 처리",
+        "보고서 변환"
+      ],
+      "note": "Skills/docs-diagram/anthropic-document-skills.md",
+      "github": "https://github.com/anthropics/skills"
+    },
+    {
+      "name": "security-guidance",
+      "type": "plugin",
+      "category": "security",
+      "subcategory": "security-guidance-plugin",
+      "status": "candidate",
+      "platforms": [
+        "claude-code"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "보안 경고",
+        "코딩 중 점검",
+        "취약 패턴 방지",
+        "보안 가이드"
+      ],
+      "note": "Plugins/security/security-guidance.md",
+      "github": "https://github.com/anthropics/claude-plugins-official"
+    },
+    {
+      "name": "claude-mem",
+      "type": "plugin",
+      "category": "context-cost",
+      "subcategory": "session-memory",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "세션 기억",
+        "맥락 유지",
+        "재설명 절감",
+        "작업 이력 검색"
+      ],
+      "note": "Plugins/context-cost/claude-mem.md",
+      "github": "https://github.com/thedotmack/claude-mem"
+    },
+    {
+      "name": "ccusage",
+      "type": "plugin",
+      "category": "context-cost",
+      "subcategory": "usage-measurement",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "토큰 사용량 측정",
+        "비용 분석",
+        "캐시 비율 확인",
+        "절감 효과 검증"
+      ],
+      "note": "Plugins/context-cost/ccusage.md",
+      "github": "https://github.com/ccusage/ccusage"
+    },
+    {
+      "name": "Postgres MCP Pro",
+      "type": "plugin",
+      "category": "data-db",
+      "subcategory": "database-mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "PostgreSQL 조회",
+        "쿼리 성능 분석",
+        "인덱스 튜닝",
+        "스키마 확인"
+      ],
+      "note": "Plugins/data-db/postgres-mcp-pro.md",
+      "github": "https://github.com/crystaldba/postgres-mcp"
+    },
+    {
+      "name": "Supabase MCP",
+      "type": "plugin",
+      "category": "data-db",
+      "subcategory": "database-mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "Supabase 관리",
+        "SQL 실행",
+        "마이그레이션",
+        "로그 확인",
+        "Edge Functions"
+      ],
+      "note": "Plugins/data-db/supabase-mcp.md",
+      "github": "https://github.com/supabase-community/supabase-mcp"
+    },
+    {
+      "name": "Exa MCP",
+      "type": "plugin",
+      "category": "research-web",
+      "subcategory": "web-search-mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "웹 검색",
+        "자료 조사",
+        "최신 정보 확인",
+        "출처 수집"
+      ],
+      "note": "Plugins/research-web/exa-mcp.md",
+      "github": "https://github.com/exa-labs/exa-mcp-server"
+    },
+    {
+      "name": "Firecrawl MCP",
+      "type": "plugin",
+      "category": "research-web",
+      "subcategory": "web-extraction-mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "웹 스크래핑",
+        "크롤링",
+        "사이트 Markdown 변환",
+        "구조화 추출"
+      ],
+      "note": "Plugins/research-web/firecrawl-mcp.md",
+      "github": "https://github.com/firecrawl/firecrawl-mcp-server"
+    },
+    {
+      "name": "research",
+      "type": "skill",
+      "category": "research-web",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "자료 조사",
+        "1차 출처 확인",
+        "인용 정리",
+        "조사 보고서"
+      ],
+      "note": "Skills/research-web/research.md",
+      "github": "https://github.com/mattpocock/skills"
+    },
+    {
+      "name": "code-review",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "official-plugin",
+      "status": "candidate",
+      "platforms": [
+        "claude-code"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "PR 리뷰",
+        "버그 탐지",
+        "코드 품질 점검"
+      ],
+      "note": "Plugins/dev-workflow/code-review.md",
+      "github": "https://github.com/anthropics/claude-plugins-official"
+    },
+    {
+      "name": "commit-commands",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "official-plugin",
+      "status": "candidate",
+      "platforms": [
+        "claude-code"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "커밋",
+        "푸시",
+        "PR 생성",
+        "브랜치 정리"
+      ],
+      "note": "Plugins/dev-workflow/commit-commands.md",
+      "github": "https://github.com/anthropics/claude-plugins-official"
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "아키텍처 개선",
+        "리팩터링 기회 발굴",
+        "모듈 결합도 점검"
+      ],
+      "note": "Skills/dev-workflow/improve-codebase-architecture.md",
+      "github": "https://github.com/mattpocock/skills"
+    },
+    {
+      "name": "handoff",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "작업 인수인계",
+        "세션 전환",
+        "맥락 압축",
+        "멀티에이전트 협업"
+      ],
+      "note": "Skills/dev-workflow/handoff.md",
+      "github": "https://github.com/mattpocock/skills"
+    },
+    {
+      "name": "OpenSpec",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "specification",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "변경 스펙",
+        "delta spec",
+        "기존 시스템 수정",
+        "스펙 아카이브"
+      ],
+      "note": "Plugins/dev-workflow/openspec.md",
+      "github": "https://github.com/Fission-AI/OpenSpec"
     }
   ]
 }
