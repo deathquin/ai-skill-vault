@@ -1031,6 +1031,26 @@
       ],
       "note": "Skills/dev-workflow/vue-skills.md",
       "github": "https://github.com/vuejs-ai/skills"
+    },
+    {
+      "name": "pyright-lsp",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "lsp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "Python 타입 검사",
+        "코드 인텔리전스",
+        "정의 이동",
+        "참조 찾기",
+        "편집 후 진단"
+      ],
+      "note": "Plugins/dev-workflow/pyright-lsp.md",
+      "github": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pyright-lsp"
     }
   ]
 }
