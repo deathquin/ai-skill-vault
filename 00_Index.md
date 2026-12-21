@@ -40,6 +40,7 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[improve-codebase-architecture]] — 구조 개선 기회를 보고서로 보여주는 정기 점검 스킬 후보
 - [[handoff]] — 세션·에이전트 인수인계 문서 압축 스킬 후보
 - [[openspec]] — 변경분(delta)만 기록하는 스펙 관리 도구 후보 (초기 개발 후 전환 후보, 채택 미확정)
+- [[vue-skills]] — Vue 3·Pinia 모범 사례 스킬 모음 후보 (초기 실험, 골라 설치)
 
 ### 디자인/UI (`design-ui`)
 

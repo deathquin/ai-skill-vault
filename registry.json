@@ -1009,6 +1009,28 @@
       ],
       "note": "Plugins/dev-workflow/openspec.md",
       "github": "https://github.com/Fission-AI/OpenSpec"
+    },
+    {
+      "name": "vue-skills",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "Vue 3 개발",
+        "Composition API",
+        "Pinia",
+        "Vue 테스트",
+        "Vue 디버깅"
+      ],
+      "note": "Skills/dev-workflow/vue-skills.md",
+      "github": "https://github.com/vuejs-ai/skills"
     }
   ]
 }
