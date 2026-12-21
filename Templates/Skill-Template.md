@@ -2,6 +2,7 @@
 type: skill
 name: 
 status: candidate
+category: # dev-workflow, design-ui, prompt-writing, docs-diagram, security, context-cost 중 하나
 tasks: []
 platforms: [] # 예: chatgpt, claude, claude-code, gemini, gemini-cli, codex, cursor, github-copilot, generic
 tested_on: []

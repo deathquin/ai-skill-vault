@@ -1,28 +1,481 @@
 {
   "version": 1,
   "updated": "2026-12-21",
-  "platform_values": ["chatgpt", "claude", "claude-code", "gemini", "gemini-cli", "codex", "cursor", "github-copilot", "generic"],
+  "platform_values": [
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "gemini",
+    "gemini-cli",
+    "codex",
+    "cursor",
+    "github-copilot",
+    "generic"
+  ],
+  "category_values": [
+    "dev-workflow",
+    "design-ui",
+    "prompt-writing",
+    "docs-diagram",
+    "security",
+    "context-cost"
+  ],
   "items": [
-    {"name": "Spec Kit", "type": "plugin", "status": "adopted", "platforms": ["claude-code", "codex", "gemini-cli", "github-copilot", "generic"], "tested_on": [], "tasks": ["스펙", "설계", "아키텍처", "태스크 분해"], "note": "Plugins/Spec-Kit.md", "github": "https://github.com/github/spec-kit"},
-    {"name": "Superpowers", "type": "plugin", "status": "adopted", "platforms": ["claude-code", "codex", "gemini-cli", "cursor", "github-copilot", "generic"], "tested_on": [], "tasks": ["구현", "TDD", "디버깅", "코드리뷰", "검증"], "note": "Plugins/Superpowers.md", "github": "https://github.com/obra/superpowers"},
-    {"name": "lane-router", "type": "skill", "status": "candidate", "platforms": ["generic"], "tested_on": [], "tasks": ["작업 분류", "절차 선택", "모델 배치"], "note": "Skills/lane-router.md", "github": null},
-    {"name": "task-packet-compiler", "type": "skill", "status": "candidate", "platforms": ["generic"], "tested_on": [], "tasks": ["태스크 분해", "병렬 실행", "파일 소유권"], "note": "Skills/task-packet-compiler.md", "github": null},
-    {"name": "verify-all", "type": "skill", "status": "candidate", "platforms": ["generic"], "tested_on": [], "tasks": ["테스트", "타입체크", "린트", "빌드", "계약 검증"], "note": "Skills/verify-all.md", "github": null},
-    {"name": "pr-ready", "type": "skill", "status": "candidate", "platforms": ["generic"], "tested_on": [], "tasks": ["PR 설명", "리뷰 준비", "위험 정리"], "note": "Skills/pr-ready.md", "github": null},
-    {"name": "Ponytail", "type": "skill", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "gemini-cli", "github-copilot", "generic"], "tested_on": [], "tasks": ["코드 단순화", "최소 변경", "과잉 구현 방지", "리팩터링"], "note": "Skills/ponytail.md", "github": "https://github.com/DietrichGebert/ponytail"},
-    {"name": "Hallmark", "type": "skill", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "github-copilot", "generic"], "tested_on": [], "tasks": ["UI 디자인", "랜딩 페이지", "디자인 감사", "AI 티 제거"], "note": "Skills/hallmark.md", "github": "https://github.com/Nutlope/hallmark"},
-    {"name": "21st.dev MCP", "type": "plugin", "category": "mcp", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "github-copilot", "generic"], "tested_on": [], "tasks": ["UI 컴포넌트 검색", "React 컴포넌트 설치", "UI 생성", "디자인 참고"], "note": "Plugins/21st-dev-mcp.md", "github": "https://github.com/21st-dev/magic-mcp"},
-    {"name": "hairline", "type": "plugin", "category": "ui-library", "status": "candidate", "platforms": ["generic"], "tested_on": [], "tasks": ["인터랙티브 일러스트", "랜딩 페이지 장식", "React 컴포넌트", "SVG 라인 아트"], "note": "Plugins/hairline.md", "github": "https://github.com/lucasmarkes/hairline"},
-    {"name": "Astryx", "type": "plugin", "category": "design-system", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "generic"], "tested_on": [], "tasks": ["React UI", "디자인 시스템", "컴포넌트", "테마", "템플릿"], "note": "Plugins/astryx.md", "github": "https://github.com/meta/astryx"},
-    {"name": "Headroom", "type": "plugin", "category": "context-compression", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "github-copilot", "generic"], "tested_on": [], "tasks": ["토큰 절약", "컨텍스트 압축", "로그 압축", "RAG 최적화", "비용 절감"], "note": "Plugins/headroom.md", "github": "https://github.com/headroomlabs-ai/headroom"},
-    {"name": "Archify", "type": "skill", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "github-copilot", "generic"], "tested_on": [], "tasks": ["아키텍처 다이어그램", "워크플로우 그림", "시퀀스 다이어그램", "ERD", "PR 설명"], "note": "Skills/archify.md", "github": "https://github.com/tt-a1i/archify"},
-    {"name": "prompt-master", "type": "skill", "status": "candidate", "platforms": ["claude", "claude-code", "chatgpt", "gemini", "codex", "cursor", "generic"], "tested_on": [], "tasks": ["프롬프트 작성", "프롬프트 개선", "AI 도구별 지시문", "이미지 프롬프트", "코딩 프롬프트"], "note": "Skills/prompt-master.md", "github": "https://github.com/nidhinjs/prompt-master"},
-    {"name": "Impeccable", "type": "skill", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "gemini-cli", "github-copilot", "generic"], "tested_on": [], "tasks": ["UI 디자인", "프론트엔드 품질", "디자인 감사", "AI 슬롭 제거", "화면 다듬기"], "note": "Skills/impeccable.md", "github": "https://github.com/pbakaus/impeccable"},
-    {"name": "im-not-ai", "type": "skill", "status": "candidate", "platforms": ["claude", "claude-code", "chatgpt", "codex", "gemini-cli", "github-copilot", "generic"], "tested_on": [], "tasks": ["한국어 윤문", "AI 티 제거", "번역투 교정", "보고서 다듬기", "커밋 메시지"], "note": "Skills/im-not-ai.md", "github": "https://github.com/epoko77-ai/im-not-ai"},
-    {"name": "fluent-korean", "type": "plugin", "category": "output-style", "status": "candidate", "platforms": ["claude-code"], "tested_on": [], "tasks": ["한국어 응답", "출력 스타일", "Claude Code 한국어", "문장 교정"], "note": "Plugins/fluent-korean.md", "github": "https://github.com/snflkd/fluent-korean"},
-    {"name": "ui-ux-pro-max-skill", "type": "skill", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "gemini-cli", "github-copilot", "generic"], "tested_on": [], "tasks": ["UI 디자인", "UX 설계", "색상 팔레트", "폰트 조합", "랜딩 페이지", "디자인 시스템"], "note": "Skills/ui-ux-pro-max-skill.md", "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"},
-    {"name": "security-audit", "type": "skill", "status": "candidate", "platforms": ["claude-code", "codex", "github-copilot", "generic"], "tested_on": [], "tasks": ["보안 감사", "취약점 점검", "코드 리뷰", "인증 점검", "권한 점검"], "note": "Skills/security-audit.md", "github": "https://github.com/cloudflare/security-audit-skill"},
-    {"name": "MarkItDown", "type": "plugin", "category": "document-conversion", "status": "candidate", "platforms": ["generic"], "tested_on": [], "tasks": ["문서 변환", "PDF Markdown", "Word 변환", "Excel 변환", "RAG 전처리"], "note": "Plugins/markitdown.md", "github": "https://github.com/microsoft/markitdown"},
-    {"name": "taste-skill", "type": "skill", "status": "candidate", "platforms": ["claude-code", "codex", "cursor", "github-copilot", "generic"], "tested_on": [], "tasks": ["프론트엔드 디자인", "랜딩 페이지", "AI 티 제거", "레이아웃", "타이포그래피"], "note": "Skills/taste-skill.md", "github": "https://github.com/Leonxlnx/taste-skill"}
+    {
+      "name": "Spec Kit",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "status": "adopted",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "스펙",
+        "설계",
+        "아키텍처",
+        "태스크 분해"
+      ],
+      "note": "Plugins/dev-workflow/Spec-Kit.md",
+      "github": "https://github.com/github/spec-kit"
+    },
+    {
+      "name": "Superpowers",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "status": "adopted",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "cursor",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "구현",
+        "TDD",
+        "디버깅",
+        "코드리뷰",
+        "검증"
+      ],
+      "note": "Plugins/dev-workflow/Superpowers.md",
+      "github": "https://github.com/obra/superpowers"
+    },
+    {
+      "name": "lane-router",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "작업 분류",
+        "절차 선택",
+        "모델 배치"
+      ],
+      "note": "Skills/dev-workflow/lane-router.md",
+      "github": null
+    },
+    {
+      "name": "task-packet-compiler",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "태스크 분해",
+        "병렬 실행",
+        "파일 소유권"
+      ],
+      "note": "Skills/dev-workflow/task-packet-compiler.md",
+      "github": null
+    },
+    {
+      "name": "verify-all",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "테스트",
+        "타입체크",
+        "린트",
+        "빌드",
+        "계약 검증"
+      ],
+      "note": "Skills/dev-workflow/verify-all.md",
+      "github": null
+    },
+    {
+      "name": "pr-ready",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "PR 설명",
+        "리뷰 준비",
+        "위험 정리"
+      ],
+      "note": "Skills/dev-workflow/pr-ready.md",
+      "github": null
+    },
+    {
+      "name": "Ponytail",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "코드 단순화",
+        "최소 변경",
+        "과잉 구현 방지",
+        "리팩터링"
+      ],
+      "note": "Skills/dev-workflow/ponytail.md",
+      "github": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "name": "Hallmark",
+      "type": "skill",
+      "category": "design-ui",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "UI 디자인",
+        "랜딩 페이지",
+        "디자인 감사",
+        "AI 티 제거"
+      ],
+      "note": "Skills/design-ui/hallmark.md",
+      "github": "https://github.com/Nutlope/hallmark"
+    },
+    {
+      "name": "21st.dev MCP",
+      "type": "plugin",
+      "category": "design-ui",
+      "subcategory": "mcp",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "UI 컴포넌트 검색",
+        "React 컴포넌트 설치",
+        "UI 생성",
+        "디자인 참고"
+      ],
+      "note": "Plugins/design-ui/21st-dev-mcp.md",
+      "github": "https://github.com/21st-dev/magic-mcp"
+    },
+    {
+      "name": "hairline",
+      "type": "plugin",
+      "category": "design-ui",
+      "subcategory": "ui-library",
+      "status": "candidate",
+      "platforms": [
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "인터랙티브 일러스트",
+        "랜딩 페이지 장식",
+        "React 컴포넌트",
+        "SVG 라인 아트"
+      ],
+      "note": "Plugins/design-ui/hairline.md",
+      "github": "https://github.com/lucasmarkes/hairline"
+    },
+    {
+      "name": "Astryx",
+      "type": "plugin",
+      "category": "design-ui",
+      "subcategory": "design-system",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "React UI",
+        "디자인 시스템",
+        "컴포넌트",
+        "테마",
+        "템플릿"
+      ],
+      "note": "Plugins/design-ui/astryx.md",
+      "github": "https://github.com/meta/astryx"
+    },
+    {
+      "name": "Headroom",
+      "type": "plugin",
+      "category": "context-cost",
+      "subcategory": "context-compression",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "토큰 절약",
+        "컨텍스트 압축",
+        "로그 압축",
+        "RAG 최적화",
+        "비용 절감"
+      ],
+      "note": "Plugins/context-cost/headroom.md",
+      "github": "https://github.com/headroomlabs-ai/headroom"
+    },
+    {
+      "name": "Archify",
+      "type": "skill",
+      "category": "docs-diagram",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "아키텍처 다이어그램",
+        "워크플로우 그림",
+        "시퀀스 다이어그램",
+        "ERD",
+        "PR 설명"
+      ],
+      "note": "Skills/docs-diagram/archify.md",
+      "github": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "name": "prompt-master",
+      "type": "skill",
+      "category": "prompt-writing",
+      "status": "candidate",
+      "platforms": [
+        "claude",
+        "claude-code",
+        "chatgpt",
+        "gemini",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "프롬프트 작성",
+        "프롬프트 개선",
+        "AI 도구별 지시문",
+        "이미지 프롬프트",
+        "코딩 프롬프트"
+      ],
+      "note": "Skills/prompt-writing/prompt-master.md",
+      "github": "https://github.com/nidhinjs/prompt-master"
+    },
+    {
+      "name": "Impeccable",
+      "type": "skill",
+      "category": "design-ui",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "UI 디자인",
+        "프론트엔드 품질",
+        "디자인 감사",
+        "AI 슬롭 제거",
+        "화면 다듬기"
+      ],
+      "note": "Skills/design-ui/impeccable.md",
+      "github": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "name": "im-not-ai",
+      "type": "skill",
+      "category": "prompt-writing",
+      "status": "candidate",
+      "platforms": [
+        "claude",
+        "claude-code",
+        "chatgpt",
+        "codex",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "한국어 윤문",
+        "AI 티 제거",
+        "번역투 교정",
+        "보고서 다듬기",
+        "커밋 메시지"
+      ],
+      "note": "Skills/prompt-writing/im-not-ai.md",
+      "github": "https://github.com/epoko77-ai/im-not-ai"
+    },
+    {
+      "name": "fluent-korean",
+      "type": "plugin",
+      "category": "prompt-writing",
+      "subcategory": "output-style",
+      "status": "candidate",
+      "platforms": [
+        "claude-code"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "한국어 응답",
+        "출력 스타일",
+        "Claude Code 한국어",
+        "문장 교정"
+      ],
+      "note": "Plugins/prompt-writing/fluent-korean.md",
+      "github": "https://github.com/snflkd/fluent-korean"
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "type": "skill",
+      "category": "design-ui",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "UI 디자인",
+        "UX 설계",
+        "색상 팔레트",
+        "폰트 조합",
+        "랜딩 페이지",
+        "디자인 시스템"
+      ],
+      "note": "Skills/design-ui/ui-ux-pro-max-skill.md",
+      "github": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "name": "security-audit",
+      "type": "skill",
+      "category": "security",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "보안 감사",
+        "취약점 점검",
+        "코드 리뷰",
+        "인증 점검",
+        "권한 점검"
+      ],
+      "note": "Skills/security/security-audit.md",
+      "github": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "name": "MarkItDown",
+      "type": "plugin",
+      "category": "docs-diagram",
+      "subcategory": "document-conversion",
+      "status": "candidate",
+      "platforms": [
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "문서 변환",
+        "PDF Markdown",
+        "Word 변환",
+        "Excel 변환",
+        "RAG 전처리"
+      ],
+      "note": "Plugins/docs-diagram/markitdown.md",
+      "github": "https://github.com/microsoft/markitdown"
+    },
+    {
+      "name": "taste-skill",
+      "type": "skill",
+      "category": "design-ui",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "프론트엔드 디자인",
+        "랜딩 페이지",
+        "AI 티 제거",
+        "레이아웃",
+        "타이포그래피"
+      ],
+      "note": "Skills/design-ui/taste-skill.md",
+      "github": "https://github.com/Leonxlnx/taste-skill"
+    }
   ]
 }
