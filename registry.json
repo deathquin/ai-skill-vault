@@ -476,6 +476,72 @@
       ],
       "note": "Skills/design-ui/taste-skill.md",
       "github": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "name": "RTK",
+      "type": "plugin",
+      "category": "context-cost",
+      "subcategory": "cli-output-filter",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "토큰 절약",
+        "셸 출력 압축",
+        "테스트 로그 축소",
+        "비용 절감"
+      ],
+      "note": "Plugins/context-cost/rtk.md",
+      "github": "https://github.com/rtk-ai/rtk"
+    },
+    {
+      "name": "caveman",
+      "type": "skill",
+      "category": "context-cost",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "토큰 절약",
+        "출력 축소",
+        "간결한 답변",
+        "비용 절감"
+      ],
+      "note": "Skills/context-cost/caveman.md",
+      "github": "https://github.com/JuliusBrussee/caveman"
+    },
+    {
+      "name": "Context Mode",
+      "type": "plugin",
+      "category": "context-cost",
+      "subcategory": "sandbox-context",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "github-copilot",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "토큰 절약",
+        "도구 출력 격리",
+        "컨텍스트 관리",
+        "비용 절감"
+      ],
+      "note": "Plugins/context-cost/context-mode.md",
+      "github": "https://github.com/mksglu/context-mode"
     }
   ]
 }
