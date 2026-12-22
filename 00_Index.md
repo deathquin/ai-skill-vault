@@ -42,11 +42,12 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[openspec]] — 변경분(delta)만 기록하는 스펙 관리 도구 후보 (초기 개발 후 전환 후보, 채택 미확정)
 - [[vue-skills]] — Vue 3·Pinia 모범 사례 스킬 모음 후보 (초기 실험, 골라 설치)
 - [[pyright-lsp]] — Claude Code에 Pyright를 연결해 편집 직후 Python 타입 진단을 받는 공식 LSP 플러그인 후보 (바이너리 별도 설치)
-- [[gstack]] — 아이디어 검토부터 QA·출하까지 역할별 스킬 번들 후보 (Spec Kit·Superpowers와 중복, 가드·QA만 선별)
+- [[gstack]] — 아이디어 검토부터 QA·출하까지 역할별 스킬 번들 후보 (Spec Kit·Superpowers와 중복, 디자인 탐색·가드·QA만 선별)
 - [[elephant-goldfish-model]] — 코끼리가 설계하고 금붕어가 맥락 없이 리뷰하는 Google 플러그인 후보 (스펙 확정 전 독립 리뷰)
 
 ### 디자인/UI (`design-ui`)
 
+- [[frontend-design]] — Anthropic 공식 디자인 방향 스킬 후보 (파일 하나, 가벼움)
 - [[hallmark]] — AI 티 나는 UI를 막는 디자인 스킬 후보
 - [[impeccable]] — UI 디자인 감사·다듬기 스킬 후보
 - [[ui-ux-pro-max-skill]] — 디자인 데이터 검색 기반 UI/UX 스킬 후보

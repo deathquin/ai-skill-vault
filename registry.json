@@ -1099,6 +1099,28 @@
       ],
       "note": "Plugins/dev-workflow/elephant-goldfish-model.md",
       "github": "https://github.com/google/elephant-goldfish-model"
+    },
+    {
+      "name": "frontend-design",
+      "type": "skill",
+      "category": "design-ui",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "UI 디자인",
+        "디자인 방향 설정",
+        "AI 티 제거",
+        "랜딩 페이지"
+      ],
+      "note": "Skills/design-ui/frontend-design.md",
+      "github": "https://github.com/anthropics/skills"
     }
   ]
 }
