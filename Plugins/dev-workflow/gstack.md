@@ -4,12 +4,12 @@ name: gstack
 status: candidate
 category: dev-workflow
 subcategory: skill-bundle
-tasks: [아이디어 검토, 계획 리뷰, 코드 리뷰, 브라우저 QA, PR 출하, 파괴적 명령 차단]
+tasks: [아이디어 검토, 계획 리뷰, 코드 리뷰, 디자인 탐색, 시각 감사, 브라우저 QA, PR 출하, 파괴적 명령 차단]
 platforms: [claude-code, codex, cursor, generic]
 tested_on: []
 risk: medium
 cost: medium
-overlap_with: [Superpowers, Spec-Kit, code-review, commit-commands, playwright-mcp, grill-me]
+overlap_with: [Superpowers, Spec-Kit, code-review, commit-commands, playwright-mcp, grill-me, hallmark, impeccable]
 last_verified: 2026-12-22
 github: https://github.com/garrytan/gstack
 source: https://github.com/garrytan/gstack
@@ -33,6 +33,11 @@ gstack은 코딩 에이전트 하나를 작은 엔지니어링 팀처럼 나눠 
 - `/qa` — 실제 브라우저를 열어 테스트하고, 버그마다 회귀 테스트를 만듭니다.
 - `/gstack-ship` — 테스트와 리뷰를 돌리고 PR을 엽니다.
 - `/careful`, `/freeze` — 파일 삭제·데이터 소실 같은 파괴적 명령을 실행 전에 막는 가드입니다.
+- `/design-consultation` — 제품 공간을 조사해 디자인 시스템을 처음부터 제안하고 `DESIGN.md`를 씁니다. 폰트·색상 미리보기와 목업 포함.
+- `/design-shotgun` — 디자인 변형 여러 개를 생성해 브라우저 비교 보드에서 고르고 반복합니다. 취향 기억이 다음 변형에 반영됩니다.
+- `/plan-design-review` — 개발 전 계획 단계에서 디자인 차원별로 점수를 매기고 빈 상태·오류 상태·모바일 같은 빈틈을 짚습니다.
+- `/design-review` — 실제 사이트를 시각 감사(간격·위계·AI 티 나는 패턴)하고, 찾은 것을 원자 커밋으로 직접 고치며 전후 스크린샷을 남깁니다.
+- `/design-html` — 확정된 목업을 반응형 HTML/CSS로 바꿉니다. React·Vue·Svelte 감지.
 
 기본 설치는 핵심 10개 스킬만 연결하고, 전체는 60개 이상(보고 시점마다 63~73개로 다름)입니다.
 
@@ -57,7 +62,18 @@ gstack은 코딩 에이전트 하나를 작은 엔지니어링 팀처럼 나눠 
 - 자체 스크립트·바이너리를 실행하므로, 설치 전 코드 확인과 텔레메트리 설정 확인이 필요합니다.
 
 ## 내 워크플로우에서의 위치
-전체를 도입하기보다 **골라 쓰는 후보**입니다. Spec Kit이 설계, Superpowers가 구현·리뷰를 맡는 현재 구조에서는 gstack의 계획·리뷰 스킬이 중복입니다. 겹치지 않는 부분은 파괴적 명령 가드(`/careful`)와 브라우저 QA 흐름 정도라, 쓴다면 그 부분만 선별하는 것이 맞습니다. 절차 전체를 gstack으로 교체하는 것은 별도 결정이 필요합니다.
+전체를 도입하기보다 **골라 쓰는 후보**입니다. Spec Kit이 스펙·설계, Superpowers가 구현·리뷰를 맡는 현재 구조에서 gstack의 계획·코드 리뷰 스킬은 중복입니다. 겹치지 않는 칸은 세 가지입니다.
+
+1. **디자인 탐색** — Spec Kit의 "설계"는 요구사항·아키텍처 설계이지 시각 디자인이 아닙니다. 목업 생성, 변형 비교, 디자인 시스템 제안은 Spec Kit에 없습니다. `/design-consultation`·`/design-shotgun`으로 방향을 정하고, 확정된 결과(`DESIGN.md`)를 Spec Kit 스펙의 디자인 요구사항으로 고정하는 순서가 맞습니다.
+2. **파괴적 명령 가드** (`/careful`, `/freeze`)
+3. **브라우저 QA 흐름** (`/qa`)
+
+주의할 경계:
+
+- `/plan-design-review`는 계획을 직접 고치는 스킬이라, Spec Kit이 plan의 진실 원본인 구조와 충돌할 수 있습니다. 쓴다면 plan 확정 **전** 리뷰 입력으로만 쓰고, 반영은 Spec Kit 쪽에서 합니다.
+- `/design-review`는 감사에서 끝나지 않고 코드를 직접 고쳐 커밋합니다. Superpowers 리뷰를 거치지 않는 수정이 되므로, 감사 결과만 받아 수정은 Superpowers로 돌리거나, 이 예외를 명시적으로 허용할지 정해야 합니다.
+- `/design-html`은 구현이라 Superpowers와 겹칩니다. 목업을 코드로 옮기는 단계는 Superpowers 쪽에 두는 편이 일관됩니다.
+- 디자인 후보인 hallmark·impeccable과도 겹칩니다. gstack 디자인 스킬은 목업·변형 생성까지 하고, hallmark·impeccable은 규칙·감사 중심이라 용도가 조금 다릅니다.
 
 ## 장점
 - 단계별 역할 분리가 검증된 형태로 짜여 있고, 커뮤니티 규모가 크다.
@@ -70,4 +86,4 @@ gstack은 코딩 에이전트 하나를 작은 엔지니어링 팀처럼 나눠 
 - 자체 바이너리 실행과 텔레메트리 확인이 필요하다.
 
 ## 한 줄 기억법
-**gstack = 아이디어부터 출하까지 역할별 스킬 묶음, 전체 도입보다 가드·QA만 골라 쓰는 후보**
+**gstack = 역할별 스킬 묶음, 전체 도입보다 디자인 탐색·가드·QA만 골라 쓰는 후보 (Spec Kit이 못 하는 시각 디자인이 핵심 빈칸)**
