@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "platform_values": [
     "chatgpt",
     "claude",
@@ -1121,6 +1121,116 @@
       ],
       "note": "Skills/design-ui/frontend-design.md",
       "github": "https://github.com/anthropics/skills"
+    },
+    {
+      "name": "Perplexity MCP",
+      "type": "plugin",
+      "category": "research-web",
+      "subcategory": "mcp-server",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "웹 검색",
+        "딥 리서치",
+        "인용 답변",
+        "실시간 정보"
+      ],
+      "note": "Plugins/research-web/perplexity-mcp.md",
+      "github": "https://github.com/perplexityai/modelcontextprotocol"
+    },
+    {
+      "name": "HyperFrames",
+      "type": "plugin",
+      "category": "design-ui",
+      "subcategory": "video-framework",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "영상 제작",
+        "모션 그래픽",
+        "자막",
+        "HTML 영상 렌더링"
+      ],
+      "note": "Plugins/design-ui/hyperframes.md",
+      "github": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "name": "Anatomy",
+      "type": "skill",
+      "category": "docs-diagram",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "개념 설명 그림",
+        "아이소메트릭 일러스트",
+        "SVG 다이어그램",
+        "기술 문서 시각화"
+      ],
+      "note": "Skills/docs-diagram/anatomy.md",
+      "github": "https://github.com/wheresryan22/anatomy"
+    },
+    {
+      "name": "REA",
+      "type": "plugin",
+      "category": "security",
+      "subcategory": "reverse-engineering",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini-cli",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "리버스 엔지니어링",
+        "바이너리 분석",
+        "앱 동작 분석",
+        "보안 감사"
+      ],
+      "note": "Plugins/security/rea.md",
+      "github": "https://github.com/morluto/rea"
+    },
+    {
+      "name": "CLI-Anything",
+      "type": "plugin",
+      "category": "dev-workflow",
+      "subcategory": "cli-generator",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "CLI 생성",
+        "에이전트 네이티브 도구",
+        "GUI 앱 자동화",
+        "하네스"
+      ],
+      "note": "Plugins/dev-workflow/cli-anything.md",
+      "github": "https://github.com/HKUDS/CLI-Anything"
     }
   ]
 }

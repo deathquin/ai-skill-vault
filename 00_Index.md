@@ -44,6 +44,7 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[pyright-lsp]] — Claude Code에 Pyright를 연결해 편집 직후 Python 타입 진단을 받는 공식 LSP 플러그인 후보 (바이너리 별도 설치)
 - [[gstack]] — 아이디어 검토부터 QA·출하까지 역할별 스킬 번들 후보 (Spec Kit·Superpowers와 중복, 디자인 탐색·가드·QA만 선별)
 - [[elephant-goldfish-model]] — 코끼리가 설계하고 금붕어가 맥락 없이 리뷰하는 Google 플러그인 후보 (스펙 확정 전 독립 리뷰)
+- [[cli-anything]] — GUI 앱을 에이전트용 CLI로 바꿔주는 생성기·허브 후보
 
 ### 디자인/UI (`design-ui`)
 
@@ -55,6 +56,7 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[21st-dev-mcp]] — UI 컴포넌트 검색·설치 MCP 후보
 - [[hairline]] — 인터랙티브 라인 일러스트 라이브러리 후보
 - [[astryx]] — Meta React 디자인 시스템 후보
+- [[hyperframes]] — HTML을 쓰면 MP4가 되는 영상 제작 프레임워크 후보
 
 ### 프롬프트·글쓰기 (`prompt-writing`)
 
@@ -67,11 +69,13 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[archify]] — 아키텍처 다이어그램 생성 스킬 후보
 - [[markitdown]] — 문서 Markdown 변환 도구 후보
 - [[anthropic-document-skills]] — PPT·Word·Excel·PDF 생성 공식 스킬 모음 후보
+- [[anatomy]] — 기술 개념을 작동하는 기계 그림으로 바꿔주는 설명 일러스트 스킬 후보
 
 ### 보안 (`security`)
 
 - [[security-audit]] — 코드 보안 감사 스킬 후보
 - [[security-guidance]] — 코딩 도중 보안 위험을 경고하는 공식 플러그인 후보
+- [[rea]] — 소스 없이 앱·바이너리를 분석하는 리버스 엔지니어링 MCP 후보 (권한 있는 대상만)
 
 ### 컨텍스트·비용 (`context-cost`)
 
@@ -92,6 +96,7 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[exa-mcp]] — 본문 추출까지 해주는 AI용 웹 검색 MCP 후보
 - [[firecrawl-mcp]] — 웹사이트를 Markdown으로 긁어오는 추출 MCP 후보
 - [[research]] — 1차 출처로 조사해 인용 붙은 파일로 남기는 스킬 후보
+- [[perplexity-mcp]] — 인용 달린 실시간 검색·리서치 공식 MCP 후보
 
 ## 폴더
 
