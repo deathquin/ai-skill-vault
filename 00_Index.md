@@ -57,6 +57,7 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[hairline]] — 인터랙티브 라인 일러스트 라이브러리 후보
 - [[astryx]] — Meta React 디자인 시스템 후보
 - [[hyperframes]] — HTML을 쓰면 MP4가 되는 영상 제작 프레임워크 후보
+- [[supanova]] — 한국어 랜딩 페이지를 에이전시급으로 뽑는 디자인 스킬 후보
 
 ### 프롬프트·글쓰기 (`prompt-writing`)
 

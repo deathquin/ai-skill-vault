@@ -1231,6 +1231,27 @@
       ],
       "note": "Plugins/dev-workflow/cli-anything.md",
       "github": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "name": "Supanova",
+      "type": "skill",
+      "category": "design-ui",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "랜딩 페이지",
+        "한국어 타이포그래피",
+        "전환 최적화",
+        "HTML 디자인"
+      ],
+      "note": "Skills/design-ui/supanova.md",
+      "github": "https://github.com/uxjoseph/supanova-design-skill"
     }
   ]
 }
