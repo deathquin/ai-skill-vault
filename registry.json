@@ -1252,6 +1252,28 @@
       ],
       "note": "Skills/design-ui/supanova.md",
       "github": "https://github.com/uxjoseph/supanova-design-skill"
+    },
+    {
+      "name": "emilkowalski/skills",
+      "type": "skill",
+      "category": "design-ui",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "애니메이션",
+        "UI 마감",
+        "모션 리뷰",
+        "디자인 엔지니어링",
+        "취향 규칙 축적"
+      ],
+      "note": "Skills/design-ui/emilkowalski-skills.md",
+      "github": "https://github.com/emilkowalski/skills"
     }
   ]
 }

@@ -58,6 +58,7 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[astryx]] — Meta React 디자인 시스템 후보
 - [[hyperframes]] — HTML을 쓰면 MP4가 되는 영상 제작 프레임워크 후보
 - [[supanova]] — 한국어 랜딩 페이지를 에이전시급으로 뽑는 디자인 스킬 후보
+- [[emilkowalski-skills]] — 애니메이션·UI 마감 검수와 취향 규칙 축적 스킬 후보
 
 ### 프롬프트·글쓰기 (`prompt-writing`)
 
