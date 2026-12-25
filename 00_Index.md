@@ -45,6 +45,7 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[gstack]] — 아이디어 검토부터 QA·출하까지 역할별 스킬 번들 후보 (Spec Kit·Superpowers와 중복, 디자인 탐색·가드·QA만 선별)
 - [[elephant-goldfish-model]] — 코끼리가 설계하고 금붕어가 맥락 없이 리뷰하는 Google 플러그인 후보 (스펙 확정 전 독립 리뷰)
 - [[cli-anything]] — GUI 앱을 에이전트용 CLI로 바꿔주는 생성기·허브 후보
+- [[mcp-builder]] — MCP 서버를 제대로 만드는 Anthropic 공식 가이드 스킬 후보
 
 ### 디자인/UI (`design-ui`)
 
@@ -59,6 +60,7 @@ AI는 먼저 [[01_AI-READING-GUIDE]]와 `registry.json`을 확인한다.
 - [[hyperframes]] — HTML을 쓰면 MP4가 되는 영상 제작 프레임워크 후보
 - [[supanova]] — 한국어 랜딩 페이지를 에이전시급으로 뽑는 디자인 스킬 후보
 - [[emilkowalski-skills]] — 애니메이션·UI 마감 검수와 취향 규칙 축적 스킬 후보
+- [[web-artifacts-builder]] — 복잡한 화면을 단일 HTML 프로토타입으로 만드는 공식 스킬 후보
 
 ### 프롬프트·글쓰기 (`prompt-writing`)
 

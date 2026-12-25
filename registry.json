@@ -1274,6 +1274,48 @@
       ],
       "note": "Skills/design-ui/emilkowalski-skills.md",
       "github": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "name": "mcp-builder",
+      "type": "skill",
+      "category": "dev-workflow",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "MCP 서버 개발",
+        "도구 설계",
+        "외부 API 연동",
+        "평가 작성"
+      ],
+      "note": "Skills/dev-workflow/mcp-builder.md",
+      "github": "https://github.com/anthropics/skills"
+    },
+    {
+      "name": "web-artifacts-builder",
+      "type": "skill",
+      "category": "design-ui",
+      "status": "candidate",
+      "platforms": [
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "tested_on": [],
+      "tasks": [
+        "웹 아티팩트",
+        "인터랙티브 프로토타입",
+        "단일 HTML 앱",
+        "React 프로토타이핑"
+      ],
+      "note": "Skills/design-ui/web-artifacts-builder.md",
+      "github": "https://github.com/anthropics/skills"
     }
   ]
 }
